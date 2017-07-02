@@ -88,6 +88,7 @@ ___
 - 金融機関　無視。銀行・保険屋・対面証券会社に用は無い。彼らは何も知らない。ネット銀行・証券をトモダチとし、セールスを遠ざけよ
 
 - ★月イチで自分の資産構成を把握する　月末にエクセルで把握する
+>[資産推移]
 
 - 家計簿で支出を把握する　「ざっくり」がコツ　予算制度、額か率か　予算別口座・封筒 資産把握ツール「マネーフォワード、マネックスワン」
 
@@ -256,6 +257,7 @@ ___
 [やる夫・やらない夫シミュレータ]: https://drive.google.com/open?id=1WobOQMLPzci_AAkCEtCE9rkgIYZKyaTb6zM-VGKwurs
 [資料集]: https://drive.google.com/open?id=0B4fcMreTqzMgcGwtUFJXMGEzZTA
 [上手な車の買い方]: http://ninjafighter.blog.fc2.com/blog-entry-2207.html
+[資産推移]: https://docs.google.com/spreadsheets/d/1xu9ETal7rIcKXPSQrmsCLMECnFOD_K6AKdd52b5Fp3k/edit?usp=sharing
 [ケリーの公式シミュレータ]: https://drive.google.com/open?id=1IMGFsbM0rmbq8gTNaNhWaW1HmpHxvXG95i8ySxvM-UY
 [よい会社のカンタンな見分け方]: https://drive.google.com/open?id=0B4fcMreTqzMgTG1SQXd0RnNUaE0
 
