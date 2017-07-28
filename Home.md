@@ -136,6 +136,7 @@ ___
 >ケリーの公式　有利なときは大きく、さほどでもないときは小さく賭ける 最大損失W　ハーフ/クォーターケリー　ポーカーの効用
 
 >[ケリーの公式シミュレータ]
+>[ケリー基準]
 
 >投資案件の収益性を比較するツール　DCF法(収益還元法は直接還元法とDiscountedCashFlow法の2つがある)
 
@@ -262,6 +263,7 @@ ___
 [上手な車の買い方]: http://ninjafighter.blog.fc2.com/blog-entry-2207.html
 [資産推移]: https://docs.google.com/spreadsheets/d/1xu9ETal7rIcKXPSQrmsCLMECnFOD_K6AKdd52b5Fp3k/edit?usp=sharing
 [ケリーの公式シミュレータ]: https://drive.google.com/open?id=1IMGFsbM0rmbq8gTNaNhWaW1HmpHxvXG95i8ySxvM-UY
+[ケリー基準]: http://www.geocities.jp/y_infty/management/index.html
 [よい会社のカンタンな見分け方]: https://drive.google.com/open?id=0B4fcMreTqzMgTG1SQXd0RnNUaE0
 
 
