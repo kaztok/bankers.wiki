@@ -179,6 +179,13 @@ ___
 
 > 分散　ミックスジュース化問題　混ぜれば混ぜるほど凡庸・正体不明に　ホントに分散になってるの?　クアトロの思想　リスクバジェッティング
 ___
+2週目　復習用まとめ
+- ケリー基準
+> 2通りか、それ以上か
+> 2通りは暗算で
+> 3通り以上はPCで　幾何平均の計算
+> 実際に応用する際に考えること　消極策2つ　資金分別とフラクショナル・ケリー　破産確率(ナウザー・バルサラの表)
+___
 
 ## 投資各論
 
@@ -267,7 +274,6 @@ ___
 ## 大局 蓋然性の高い未来
 トマ・ピケティ予測とそれに応じた行動
 ___
-
 [やる夫・やらない夫シミュレータ]: https://drive.google.com/open?id=1WobOQMLPzci_AAkCEtCE9rkgIYZKyaTb6zM-VGKwurs
 [資料集]: https://drive.google.com/open?id=0B4fcMreTqzMgcGwtUFJXMGEzZTA
 [上手な車の買い方]: http://ninjafighter.blog.fc2.com/blog-entry-2207.html
